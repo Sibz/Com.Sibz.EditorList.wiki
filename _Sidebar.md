@@ -1,7 +1,6 @@
 ### ListDrawer
 #### IsFoldedOut
-
-  UseFoldout
+#### UseFoldout
 
 Ordered
 
