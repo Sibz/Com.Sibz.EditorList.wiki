@@ -1,6 +1,6 @@
 + ListDrawer
 ---
-    [IsFoldedOut]()
+    IsFoldedOut
     UseFoldout
 Ordered
 IndentContent
