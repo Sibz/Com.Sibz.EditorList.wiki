@@ -1,0 +1,1 @@
+https://github.com/Sibz/Com.Sibz.EditorList/wiki
