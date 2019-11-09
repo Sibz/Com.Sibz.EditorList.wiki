@@ -1,0 +1,1 @@
+Every part of the property drawer is design to be customisable.
