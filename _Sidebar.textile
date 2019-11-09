@@ -18,3 +18,9 @@
 "ClearList":ToUpdate
 "DeleteItem":ToUpdate
 "MoveTo":ToUpdate
+
+*ObjectListDrawer*
+"AllowNullObjects":ToUpdate
+"ClearButton":ToUpdate
+"AddObjectField":ToUpdate
+"ClearItem":ToUpdate
