@@ -1,5 +1,5 @@
 *ListDrawer*
-"IsFoldedOut":ListDrawer/IsFoldedOut
+"IsFoldedOut":ListDrawer\IsFoldedOut
 "UseFoldout":ToUpdate
 "Ordered":ToUpdate
 "IndentContent":ToUpdate
