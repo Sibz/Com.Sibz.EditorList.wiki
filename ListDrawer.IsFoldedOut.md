@@ -1,2 +1,7 @@
-
-Internally stores state of fold-out. Can be overridden if implementation requires fold-out state to be stored elsewhere. I.e. in property so is saved between editor sessions.
+```csharp
+        /// <summary>
+        /// Stores state of foldout
+        /// This can be overridden to allow implementor to save the state
+        /// </summary>
+        public virtual bool IsFoldedOut { get; set; } = true;
+```
